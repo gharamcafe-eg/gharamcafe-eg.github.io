@@ -1,1 +1,19 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>كافيه غرام - المعمورة، الإسكندرية</title><link rel="stylesheet" href="main.css"></head><body><div id="root"></div><script src="main.js"></script></body></html>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>كافيه غرام - المعمورة، الإسكندرية</title><link rel="stylesheet" href="main.css">
+<style>
+#gload{position:fixed;inset:0;display:grid;place-items:center;align-content:center;gap:18px;background:#faf6ee;transition:opacity .5s}
+#gload svg{width:min(62vw,240px);height:auto;overflow:visible}
+.gl-ring{fill:#fff;stroke:#c9983f;stroke-width:3;stroke-dasharray:420;stroke-dashoffset:420;animation:gld 1.1s ease-out forwards}
+.gl-fill{fill:#fff;opacity:0;animation:glf .5s .2s forwards}
+.gl-txt{font:700 74px 'Noto Naskh Arabic','Amiri','Segoe UI',Tahoma,serif;fill:transparent;stroke:#0f3a42;stroke-width:2;stroke-dasharray:420;stroke-dashoffset:420;animation:gld 1.4s .6s ease-out forwards,glfill .5s 1.9s forwards}
+.gl-eye{fill:#0f3a42;transform-box:fill-box;transform-origin:center;opacity:0;animation:glf .3s 2.0s forwards}
+.gl-wink{animation:glf .3s 2.0s forwards,glw .5s 2.5s ease-in-out 1}
+.gl-star{fill:#c9983f;transform-box:fill-box;transform-origin:center;transform:scale(0);animation:gls .5s 2.6s ease-out forwards}
+.gl-bar{width:120px;height:3px;border-radius:3px;background:#eadfca;overflow:hidden}
+.gl-bar i{display:block;height:100%;width:40%;background:#c9983f;animation:glb 1.1s ease-in-out infinite}
+@keyframes gld{to{stroke-dashoffset:0}}
+@keyframes glf{to{opacity:1}}
+@keyframes glfill{to{fill:#0f3a42}}
+@keyframes glw{0%,100%{transform:scaleY(1)}45%,55%{transform:scaleY(.08)}}
+@keyframes gls{0%{transform:scale(0) rotate(0)}70%{transform:scale(1.3) rotate(40deg)}100%{transform:scale(1) rotate(45deg)}}
+@keyframes glb{0%{transform:translateX(-120%)}100%{transform:translateX(320%)}}
+</style></head><body><div id="root"><div id="gload"><svg viewBox="0 0 200 200" aria-label="جاري التحميل"><circle class="gl-fill" cx="100" cy="100" r="92"/><circle class="gl-ring" cx="100" cy="100" r="92"/><text class="gl-txt" x="100" y="128" text-anchor="middle">غرام</text><ellipse class="gl-eye" cx="78" cy="58" rx="6" ry="8"/><ellipse class="gl-eye gl-wink" cx="122" cy="58" rx="6" ry="8"/><path class="gl-star" d="M150 40l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/></svg><div class="gl-bar"><i></i></div></div></div><script src="main.js"></script></body></html>
