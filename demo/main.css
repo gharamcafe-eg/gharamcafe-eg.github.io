@@ -57,3 +57,61 @@ body{background:#0d0a08}
 .a-fine{color:#8c7d65}
 .a-fab-wa{background:linear-gradient(135deg,#ecd08a,#b8923f);color:#1a130a!important}
 #demo-pill{background:#b3261e!important}
+
+/* LUXURY DARK (demo) - all surfaces dark, gold accents */
+html,body,#root{background:#0b0806!important}
+.a-root{--dk:#080605;--dk2:#171109;--gold:#d9b66a;--gold2:#b8923f;--link:#e3c37d;--ink:#f1e6cc;--mut:#b4a483;--line:#3a2e1c;--ivory:#0f0b08;--card:#1a1410;--card2:#221a12;background:radial-gradient(ellipse at top,#1b140d 0%,#0f0b08 55%,#080605 100%) fixed!important;color:var(--ink)}
+.a-root,.a-root p,.a-root span,.a-root li,.a-root small{color:inherit}
+.a-box,.a-empty,.a-card,.a-item,.a-bar,.a-side,.a-buy{background:linear-gradient(180deg,#1d160f,#15100b)!important;color:var(--ink)!important;border:1px solid #d9b66a30!important;box-shadow:0 10px 32px #000a!important}
+.a-scroller .a-card,.a-grid .a-card{background:linear-gradient(180deg,#1f1810,#15100b)!important;border:1px solid #d9b66a28!important}
+.a-grid .a-card:hover{box-shadow:0 18px 40px #000c,0 0 0 1px #d9b66a66!important}
+.a-card-img,.a-gal-main,.a-thumbs button{background:#120d09!important;border-color:#3a2e1c}
+.a-thumbs button.on{border-color:var(--gold)!important}
+.a-card-title,.a-info h1,.a-catcard h2,.a-box-head h2,.a-side h3,.a-info h3{color:#f6e7bd!important}
+.a-card-title:hover,.a-link:hover,.a-side button:hover,.a-crumb button:hover{color:#fff!important}
+.a-link,.a-crumb button{color:#e3c37d!important}
+.a-price,.a-price bdi,.a-price sup{color:#f0d48c!important}
+.a-rate{color:#d9b66a!important}.a-rate b{color:#f6e7bd!important}
+.a-mini span,.a-desc,.a-facts b,.a-side button,.a-bar{color:#e8dcc0!important}
+.a-muted,.a-card-en,.a-crumb,.a-addr,.a-facts,.a-fine,.a-side small{color:#b4a483!important}
+.a-side button.on{background:#2a2014!important;color:#f0d48c!important}
+.a-bar select{background:#120d09!important;color:#f1e6cc!important;border:1px solid #d9b66a55!important}
+.a-search{background:#120d09!important;border:1px solid #d9b66a99!important}
+.a-search select{background:#241a10!important;color:#ecdcb4!important;border-inline-end:1px solid #d9b66a40!important}
+.a-search input{background:transparent!important;color:#f6e7bd!important}
+.a-search input::placeholder{color:#9a8a68}
+.a-info hr{border-top-color:#d9b66a30!important}
+.a-btn{color:#1a130a!important}
+.a-btn-dark{background:linear-gradient(135deg,#2a2016,#0d0a08)!important;color:#f3e2b3!important;border-color:#d9b66a!important}
+.a-top{background:#120d09!important;color:#e8dcc0!important}
+.a-follow{background:radial-gradient(ellipse at top,#2a1e11,#080605 75%)!important}
+.a-links a{background:linear-gradient(180deg,#221a12,#15100b)!important;border:1px solid #d9b66a55!important;color:#f3e2b3!important}
+.a-links a svg,.a-links a svg *{fill:#d9b66a!important;stroke:none}
+.a-links a svg [fill="none"]{fill:none!important}
+.a-links b{color:#f3e2b3!important}
+.a-thanks{background:#080605!important}
+.a-gal-tag{background:#080605d9!important}
+.a-logo img{background:#120d09!important}
+.a-loc small,.a-hlink small{color:#c8b88f!important}
+.a-hero p{color:#e5d8bb!important}
+/* loader / splash */
+#gload{background:radial-gradient(ellipse at center,#1d150d 0%,#080605 75%)!important}
+#gf stop:nth-child(1){stop-color:#f0d48c!important}
+#gf stop:nth-child(2){stop-color:#c9a04a!important}
+#gf stop:nth-child(3){stop-color:#8a6420!important}
+.gl-bar{background:#2a2016!important}
+.gl-bar i{background:linear-gradient(90deg,#8a6420,#f0d48c)!important}
+.gl-sh{background:radial-gradient(ellipse at center,rgba(217,182,106,.28),rgba(0,0,0,0) 70%)!important}
+/* scrollbars + selection + dialogs */
+::selection{background:#d9b66a;color:#120d09}
+.a-root dialog,.a-root [role=dialog]{background:#1a1410!important;color:#f1e6cc!important;border:1px solid #d9b66a66!important}
+:root{color-scheme:dark}
+html{scrollbar-color:#b8923f #120d09}
+.a-scroller,.a-side{scrollbar-color:#b8923f #120d09;scrollbar-width:thin}
+::-webkit-scrollbar{background:#120d09;width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:#8a6c2e;border-radius:6px}
+::-webkit-scrollbar-track{background:#120d09}
+::-webkit-scrollbar-corner{background:#120d09}
+.a-box,.a-box li,.a-box p{color:#e8dcc0!important}
+.a-box a{color:#e3c37d!important}.a-box a:hover{color:#fff!important}
+.a-box li{border-bottom:1px solid #d9b66a1f;padding:3px 0}
