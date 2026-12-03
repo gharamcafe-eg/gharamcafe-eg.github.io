@@ -15,14 +15,7 @@ function fix(root){
   }
 }
 function bar(){
-  if(document.getElementById('demo-strip'))return;
-  var s=document.createElement('div');
-  s.id='demo-strip';
-  s.setAttribute('dir','rtl');
-  s.style.cssText='position:relative;z-index:50;background:#b3261e;color:#fff;text-align:center;font:600 13px/1.5 system-ui,Arial,sans-serif;padding:6px 10px';
-  s.textContent='نسخة تجريبية (مثال فقط) \u2014 مش الموقع الرسمي لكافيه غرام وأزرار التواصل متوقفة';
-  var r=document.getElementById('root');
-  document.body.insertBefore(s,r||document.body.firstChild);
+  if(document.getElementById('demo-pill'))return;
   var p=document.createElement('div');
   p.id='demo-pill';
   p.setAttribute('dir','rtl');
