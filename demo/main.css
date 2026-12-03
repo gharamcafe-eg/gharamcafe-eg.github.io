@@ -123,3 +123,5 @@ a[data-off],a[aria-disabled="true"]{opacity:1!important;filter:none!important;cu
 .a-fab-wa svg{fill:#1a130a}
 a[data-off]:hover{filter:brightness(1.12)!important}
 .a-loc,.a-hlink{color:#f1e6cc!important}
+
+a.a-btn[data-off],a.a-btn-sm{color:#1a130a!important;font-weight:700;text-shadow:none!important}
