@@ -1,5 +1,5 @@
 (function(){
-var BAD=/(^tel:)|wa\.me|whatsapp\.com|google\.com\/maps|maps\.app\.goo\.gl|goo\.gl\/maps|instagram\.com|facebook\.com|fb\.com/i;
+var BAD=/(^tel:)|wa\.me|whatsapp\.com|google\.com\/maps|maps\.app\.goo\.gl|goo\.gl\/maps|instagram\.com|facebook\.com|fb\.com|tiktok\.com|snapchat\.com|youtube\.com|youtu\.be|t\.me|telegram\.|(^mailto:)|(^sms:)|twitter\.com|(^https?:\/\/(www\.)?x\.com)|linkedin\.com|threads\.net|pinterest\.com|(^https?:\/\/(?!gharamcafe-eg\.github\.io))/i;
 function fix(root){
   var as=(root||document).querySelectorAll('a[href]');
   for(var i=0;i<as.length;i++){
